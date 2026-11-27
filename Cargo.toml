@@ -15,7 +15,7 @@ authors = ["Carter Himmel <carter@fyko.net>"]
 [dependencies]
 image = { version = "0.25.10", default-features = false }
 serde = { version = "1.0.229", optional = true, features = ["derive"] }
-tract-onnx = "0.23.10"
+tract-onnx = "0.23.11"
 
 [dev-dependencies]
 tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }
